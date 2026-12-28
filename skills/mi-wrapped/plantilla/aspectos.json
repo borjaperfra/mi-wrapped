@@ -1,0 +1,12 @@
+{
+  "riso": { "para": "Dos tintas, como un cartel impreso en risografía", "fuente": "Bricolage Grotesque", "titulos": "Bricolage Grotesque", "peso": 600, "apretado": -0.03, "cero": 0.12, "grosor": 1.3, "modo": "claro",
+    "claro": { "fondo": "#fff4e6", "tinta": "#1c2a6b", "acento": "#c8321f" }, "oscuro": { "fondo": "#141b45", "tinta": "#fff0dc", "acento": "#ff8a70" } },
+  "periodico": { "para": "Papel y letra con remates, para años de leer y escribir", "fuente": "Newsreader", "titulos": "Newsreader", "respaldo": "Georgia, serif", "peso": 400, "apretado": -0.03, "cero": 0.075, "grosor": 0.9, "modo": "claro",
+    "claro": { "fondo": "#f7f3ea", "tinta": "#1f1b16", "acento": "#8a1c1c" }, "oscuro": { "fondo": "#1a1815", "tinta": "#efe8da", "acento": "#f0a08c" } },
+  "noche": { "para": "Oscuro con una luz encendida", "fuente": "Space Grotesk", "titulos": "Space Grotesk", "peso": 500, "apretado": -0.04, "cero": 0.09, "grosor": 1.1, "modo": "oscuro",
+    "claro": { "fondo": "#eef1f4", "tinta": "#12171f", "acento": "#0b5d57" }, "oscuro": { "fondo": "#0f141b", "tinta": "#e8edf2", "acento": "#ffd166" } },
+  "cuaderno": { "para": "Letra de mano y tinta azul, para algo más íntimo", "fuente": "Patrick Hand", "titulos": "Patrick Hand", "respaldo": "cursive", "peso": 400, "apretado": 0, "cero": 0.08, "grosor": 1.2, "modo": "claro",
+    "claro": { "fondo": "#fbfaf5", "tinta": "#23262e", "acento": "#1f4fbf" }, "oscuro": { "fondo": "#1e2a27", "tinta": "#f1efe2", "acento": "#f3dc8b" } },
+  "terminal": { "para": "Letra de máquina, para quien vive en una consola", "fuente": "IBM Plex Mono", "titulos": "IBM Plex Mono", "respaldo": "monospace", "peso": 400, "apretado": -0.06, "cero": 0.08, "grosor": 1, "modo": "oscuro",
+    "claro": { "fondo": "#f3f4ef", "tinta": "#151812", "acento": "#22663a" }, "oscuro": { "fondo": "#0c110d", "tinta": "#d9e6da", "acento": "#7ee08f" } }
+}

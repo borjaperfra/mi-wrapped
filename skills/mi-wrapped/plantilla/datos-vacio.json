@@ -1,0 +1,14 @@
+{
+  "anio": 2026,
+  "idioma": "es",
+  "nombre": "",
+  "usuario": "",
+  "enlace": "",
+  "entradilla": "",
+  "cierre": "",
+  "aspecto": { "base": "" },
+  "meses": [
+    { "mes": 1, "dibujo": "", "items": [] }
+  ],
+  "balance": []
+}

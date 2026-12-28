@@ -1,0 +1,343 @@
+{
+ "anio": 2026,
+ "idioma": "es",
+ "nombre": "Lía Inventada",
+ "usuario": "@liainventada",
+ "enlace": "https://example.com/liainventada",
+ "entradilla": "El año en que rompí 41 tazas, abrí un taller y me adoptó un gato.",
+ "cierre": "El horno ya está encendido.",
+ "aspecto": {
+  "base": "riso"
+ },
+ "meses": [
+  {
+   "mes": 1,
+   "dibujo": "lio",
+   "items": [
+    {
+     "tipo": "lista",
+     "titulo": "Propósitos de 2026",
+     "fecha": "2026-01-02",
+     "puntos": [
+      "Que una taza me salga redonda",
+      "Dejar de comprar barro a escondidas",
+      "Ir en bici al trabajo"
+     ]
+    },
+    {
+     "tipo": "tuit",
+     "texto": "No tengo ni idea de lo que estoy haciendo, pero el barro [circulo|tampoco].",
+     "original": "No tengo ni idea de lo que estoy haciendo, pero el barro tampoco.",
+     "enlace": "https://example.com/liainventada/1",
+     "fecha": "2026-01-18",
+     "likes": 38,
+     "grande": true,
+     "img": "torno.svg"
+    }
+   ]
+  },
+  {
+   "mes": 3,
+   "dibujo": "taza",
+   "items": [
+    {
+     "tipo": "tuit",
+     "texto": "Primera taza que no pierde agua. La voy a enmarcar.",
+     "original": "Primera taza que no pierde agua. La voy a enmarcar.",
+     "enlace": "https://example.com/liainventada/2",
+     "fecha": "2026-03-09",
+     "likes": 212,
+     "img": "estanteria.svg"
+    },
+    {
+     "tipo": "foto",
+     "img": "estanteria.svg",
+     "alt": "Estantería con piezas de cerámica de colores",
+     "enlace": "https://example.com/liainventada/2"
+    },
+    {
+     "tipo": "hito",
+     "titulo": "Mi primera taza entera",
+     "fecha": "2026-03-09"
+    },
+    {
+     "tipo": "tarjeta",
+     "etiqueta": "Artículo",
+     "titulo": "Todo lo que hice mal con el esmalte",
+     "img": "esmalte.svg",
+     "enlace": "https://example.com/esmalte",
+     "likes": 64,
+     "fecha": "2026-03-21"
+    },
+    {
+     "tipo": "tarjeta",
+     "etiqueta": "Repo",
+     "titulo": "Una calculadora de esmaltes",
+     "img": "codigo.svg",
+     "enlace": "https://example.com/repo",
+     "estrellas": 57,
+     "fechaTexto": "en GitHub"
+    }
+   ]
+  },
+  {
+   "mes": 4,
+   "dibujo": "bici",
+   "items": [
+    {
+     "tipo": "tuit",
+     "texto": "He ido en bici al trabajo. Una vez. Que conste.",
+     "original": "He ido en bici al trabajo. Una vez. Que conste. Mañana ya veremos",
+     "enlace": "https://example.com/liainventada/3",
+     "fecha": "2026-04-14",
+     "likes": 91
+    },
+    {
+     "tipo": "hito",
+     "titulo": "Compro un horno de segunda mano",
+     "fecha": "2026-04-22"
+    }
+   ]
+  },
+  {
+   "mes": 5,
+   "items": [
+    {
+     "tipo": "hito",
+     "titulo": "Abro el taller",
+     "fecha": "2026-05-04",
+     "enlace": "https://example.com/liainventada/4"
+    },
+    {
+     "tipo": "tuit",
+     "texto": "Hoy [subraya|abro el taller]. Si pasáis por delante, haced como que es más grande.",
+     "original": "Hoy abro el taller. Si pasáis por delante, haced como que es más grande.",
+     "enlace": "https://example.com/liainventada/4",
+     "fecha": "2026-05-04",
+     "likes": 1480,
+     "foto": true,
+     "img": "puerta.svg",
+     "alt": "Puerta roja con un cartel de abierto"
+    },
+    {
+     "tipo": "tarjeta",
+     "etiqueta": "Web",
+     "titulo": "La tienda del taller",
+     "img": "web.svg",
+     "enlace": "https://example.com/tienda",
+     "fecha": "2026-05-12"
+    },
+    {
+     "tipo": "contador",
+     "texto": "tazas vendidas en la web del taller",
+     "datos": [
+      [
+       "2026-05-12",
+       0
+      ],
+      [
+       "2026-05-14",
+       160
+      ],
+      [
+       "2026-05-20",
+       310
+      ],
+      [
+       "2026-06-02",
+       620
+      ],
+      [
+       "2026-06-20",
+       905
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "mes": 6,
+   "dibujo": "palabra:adiós",
+   "anima": "tiembla",
+   "items": [
+    {
+     "tipo": "tuit",
+     "texto": "No sé cómo decir esto sin que suene a drama.",
+     "original": "No sé cómo decir esto sin que suene a drama. Dejo la oficina",
+     "enlace": "https://example.com/liainventada/5",
+     "fecha": "2026-06-26",
+     "likes": 430,
+     "grande": true,
+     "efecto": "dudas"
+    },
+    {
+     "tipo": "hito",
+     "titulo": "Mi último día en la oficina",
+     "fecha": "2026-06-26"
+    }
+   ]
+  },
+  {
+   "mes": 7,
+   "dibujo": "avion",
+   "items": [
+    {
+     "tipo": "tuit",
+     "texto": "Vacaciones. Me he traído barro.",
+     "original": "Vacaciones. Me he traído barro.",
+     "enlace": "https://example.com/liainventada/6",
+     "fecha": "2026-07-20",
+     "likes": 127,
+     "img": "mapa.svg"
+    },
+    {
+     "tipo": "hito",
+     "titulo": "Primera clase con alumnos",
+     "fecha": "2026-07-28"
+    }
+   ]
+  },
+  {
+   "mes": 8,
+   "cuerda": true,
+   "texto": "En agosto no toqué el barro. Toca tú la cuerda, si quieres."
+  },
+  {
+   "mes": 9,
+   "items": [
+    {
+     "tipo": "texto",
+     "texto": "La feria de septiembre salió tan bien que hice cromos."
+    },
+    {
+     "tipo": "sobre",
+     "cromos": [
+      {
+       "nombre": "El Gato",
+       "rareza": "Legendaria",
+       "img": "gato.svg"
+      },
+      {
+       "nombre": "Taza coja",
+       "rareza": "Común",
+       "img": "estanteria.svg"
+      },
+      {
+       "nombre": "El torno",
+       "rareza": "Rara",
+       "img": "torno.svg"
+      },
+      {
+       "nombre": "Día de feria",
+       "rareza": "Épica",
+       "img": "feria.svg"
+      },
+      {
+       "nombre": "La puerta roja",
+       "rareza": "Rara",
+       "img": "puerta.svg"
+      },
+      {
+       "nombre": "Accidente con esmalte",
+       "rareza": "Común",
+       "img": "esmalte.svg"
+      }
+     ]
+    },
+    {
+     "tipo": "foto",
+     "img": "feria.svg",
+     "alt": "Tres puestos de feria con piezas de cerámica",
+     "pie": "Feria del Barro Imaginario"
+    },
+    {
+     "tipo": "hito",
+     "titulo": "Mi primera feria",
+     "fecha": "2026-09-19"
+    }
+   ]
+  },
+  {
+   "mes": 10,
+   "dibujo": "estrella",
+   "items": [
+    {
+     "tipo": "tuit",
+     "texto": "Alguien ha puesto la estrella 57 a mi calculadora de esmaltes. Gracias, desconocido.",
+     "original": "Alguien ha puesto la estrella 57 a mi calculadora de esmaltes. Gracias, desconocido.",
+     "enlace": "https://example.com/liainventada/7",
+     "fecha": "2026-10-08",
+     "likes": 76
+    },
+    {
+     "tipo": "estrellas",
+     "numero": 57
+    },
+    {
+     "tipo": "hito",
+     "titulo": "Primer encargo grande: 40 cuencos",
+     "fecha": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "mes": 11,
+   "cuerda": true,
+   "texto": "Cuarenta cuencos y cero tuits."
+  },
+  {
+   "mes": 12,
+   "dibujo": "corazon",
+   "items": [
+    {
+     "tipo": "tuit",
+     "texto": "Entró al taller a dormir la siesta y [circulo|ya no se ha ido].",
+     "original": "Entró al taller a dormir la siesta y ya no se ha ido.",
+     "enlace": "https://example.com/liainventada/8",
+     "fecha": "2026-12-05",
+     "likes": 655,
+     "grande": true,
+     "img": "gato.svg"
+    },
+    {
+     "tipo": "foto",
+     "img": "gato.svg",
+     "alt": "Dibujo de un gato azul sobre fondo amarillo"
+    },
+    {
+     "tipo": "hito",
+     "titulo": "Me adopta un gato",
+     "fecha": "2026-12-05"
+    }
+   ]
+  }
+ ],
+ "balance": [
+  {
+   "tipo": "lista",
+   "titulo": "¿Y los propósitos?",
+   "puntos": [
+    {
+     "texto": "Que una taza me salga redonda",
+     "hecho": true,
+     "nota": "En marzo"
+    },
+    {
+     "texto": "Dejar de comprar barro a escondidas",
+     "hecho": false,
+     "nota": "Ahora lo compro delante de todos"
+    },
+    {
+     "texto": "Ir en bici al trabajo",
+     "hecho": true,
+     "nota": "Una vez cuenta"
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "grande": true,
+   "texto": "Gracias por comprar tazas cojas."
+  }
+ ]
+}

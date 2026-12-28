@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>Catálogo de trazos</title>
+<style>body{margin:24px;font:16px system-ui;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}figure{margin:0}canvas{width:100%;display:block}</style>
+<script src="trazos.js"></script><script src="propios.js"></script>
+<body>
+<script>
+var P = window.PROPIOS || {};
+Object.keys(P).concat(Trazos.nombres, ['palabra:hola', 'palabra:adiós', 'palabra:abcdefghi', 'palabra:jklmnñopq', 'palabra:rstuvwxyz']).forEach(function (n) {
+  var d = Trazos.dame(n, P), f = document.createElement('figure'), c = document.createElement('canvas'), g = c.getContext('2d');
+  c.width = 640; c.height = 400; var s = Math.min(640 / (d.ancho + 6), 7); g.setTransform(s, 0, 0, s, (640 - d.ancho * s) / 2, 330);
+  g.lineCap = g.lineJoin = 'round';
+  var draw = function (p, w) { g.lineWidth = .6 * (w || 1); g.beginPath(); Trazos.suave(p, .4).forEach(function (q, i) { g[i ? 'lineTo' : 'moveTo'](q[0], q[1]); }); g.stroke(); };
+  draw(d.puntos); (d.extras || []).forEach(function (e) { draw(e.p, e.g); });
+  f.append(c, n); document.body.append(f);
+});
+</script>
