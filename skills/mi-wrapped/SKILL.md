@@ -5,6 +5,10 @@ description: Monta el resumen del año de una persona como una web horizontal qu
 
 # Mi wrapped
 
+Cada persona cuenta su propio año, con sus tuits y sus hitos, en un formato común: la línea que sale del cero, los meses en horizontal, las citas con sus likes, los hitos marcados sobre la línea y el cero del año siguiente para dibujar. El formato se mantiene parecido. El contenido, los dibujos y las frases salen siempre de esa persona.
+
+De referencia está https://borjaperezfrances.com/wrapped2026. Enséñasela si quiere ver cómo queda uno terminado, pero no copies sus textos, sus hitos ni sus chistes. Tampoco uses los de `ejemplo/`.
+
 El resultado es una carpeta con `datos.json` (lo único que se edita), `img/` y la web en `web/`. Todo ocurre en el ordenador de la persona. No publiques nada ni subas ficheros a ningún sitio salvo que te lo pida.
 
 Habla en el idioma de la persona. `SKILL` es la carpeta de este fichero.
@@ -16,7 +20,8 @@ En un solo mensaje:
 - Qué año y dónde guardar la carpeta.
 - De dónde sacar los momentos: X, GitHub, fotos, notas o lo que te cuente.
 - Dos o tres cosas de su año que tienen que salir sí o sí.
-- Qué aspecto quiere. Enséñale los cinco de `plantilla/aspectos.json` con su descripción y pregunta si tiene un color o una letra suyos. No elijas tú sin decírselo.
+- Su usuario de X y si tiene el archivo de datos.
+- Si le vale el aspecto `original` (blanco y negro) o prefiere otro de `plantilla/aspectos.json`, o su propio color y letra. Si no dice nada, usa `original`.
 
 ```bash
 node SKILL/scripts/crear.mjs <carpeta>
@@ -25,6 +30,8 @@ node SKILL/scripts/crear.mjs <carpeta>
 Pon el año en `datos.json`.
 
 ## 2. Recopila
+
+Recorre el año entero, de enero al último mes, y saca dos listas: los tuits que más gustaron de cada mes y los hitos (trabajos, charlas, lanzamientos, mudanzas, gente que llega). Muchos hitos no están en X, así que pregunta por ellos mes a mes.
 
 Lee `referencias/recopilar.md` antes de empezar. En resumen:
 

@@ -6,7 +6,7 @@
   "enlace": "",
   "entradilla": "",
   "cierre": "",
-  "aspecto": { "base": "" },
+  "aspecto": { "base": "original" },
   "meses": [
     { "mes": 1, "dibujo": "", "items": [] }
   ],

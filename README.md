@@ -4,7 +4,13 @@ Una skill de Claude Code para montar el resumen de tu año: una web que se recor
 
 Todo se hace en tu ordenador. Si luego quieres publicarla, es una carpeta de ficheros normales que puedes subir donde te apetezca.
 
-Nació de [borjaperezfrances.com/wrapped2026](https://borjaperezfrances.com/wrapped2026), el mío. La plantilla trae cinco aspectos distintos y se le pueden cambiar los colores, la letra y los dibujos, para que el tuyo se parezca a ti.
+Este es el mío, y se puede recorrer entero en [borjaperezfrances.com/wrapped2026](https://borjaperezfrances.com/wrapped2026):
+
+![Portada de mi wrapped: «2026» en grande, con el cero dibujado a línea](docs/portada.png)
+
+![Mayo en mi wrapped: tuits con sus likes y los hitos marcados sobre la línea](docs/mayo.png)
+
+El tuyo tendrá el mismo formato, con tus tuits y tus hitos de todo el año. Sale en blanco y negro, como el mío, y si quieres hay otros cinco aspectos o puedes poner tus colores y tu letra.
 
 ## Instalar
 
@@ -18,7 +24,7 @@ Abre Claude Code en la carpeta donde quieras guardarlo y pídeselo:
 Hazme el wrapped de mi año
 ```
 
-Te hará unas pocas preguntas, reunirá tus momentos y te enseñará la lista antes de montar nada. Tú decides qué entra.
+Te preguntará tu usuario de X y qué no puede faltar, repasará el año mes a mes buscando tus tuits con más likes y tus hitos, y te enseñará la lista antes de montar nada. Tú decides qué entra.
 
 ## Qué necesitas
 
@@ -39,7 +45,7 @@ Solo se usan tus cuentas. La skill no pide contraseñas ni guarda sesiones, y no
 
 ## Verlo antes de hacer el tuyo
 
-El ejemplo es el año de Lía Inventada, una ceramista que no existe. Las imágenes están hechas con código.
+El repo trae un ejemplo para probar sin usar tus datos: el año de Lía Inventada, una ceramista que no existe. Las imágenes están hechas con código.
 
 ```bash
 git clone https://github.com/borjaperfra/mi-wrapped

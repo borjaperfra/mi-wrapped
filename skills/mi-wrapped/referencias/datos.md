@@ -75,6 +75,7 @@ Empieza por una base y cambia lo que quieras:
 
 | Base | Cómo es |
 | --- | --- |
+| `original` | Blanco y negro con Inter. Es el que sale si no eliges otro |
 | `riso` | Dos tintas, como un cartel en risografía |
 | `periodico` | Papel y letra con remates |
 | `noche` | Oscuro, con la línea amarilla |

@@ -184,8 +184,8 @@ if ((D.balance || []).length > 2) largo.push('el balance tiene más de 2 piezas'
 if (pant > 22) largo.push(`el recorrido ocupa unas ${Math.round(pant)} pantallas de escritorio (la medida es 20)`);
 
 // ---- Aspecto ----
-const BASES = JSON.parse(fs.readFileSync(path.join(RAIZ, 'plantilla', 'aspectos.json'), 'utf8')), ap = D.aspecto || {};
-if (!BASES[ap.base]) mal.push(`Elige un aspecto: "aspecto": { "base": "…" }. Hay ${Object.keys(BASES).join(', ')}, y encima puedes cambiar colores y letra.`);
+const BASES = JSON.parse(fs.readFileSync(path.join(RAIZ, 'plantilla', 'aspectos.json'), 'utf8')), ap = { ...(D.aspecto || {}) }; ap.base ||= 'original';
+if (!BASES[ap.base]) mal.push(`No conozco el aspecto "${ap.base}". Hay ${Object.keys(BASES).join(', ')}, y encima puedes cambiar colores y letra.`);
 const E = { ...BASES[ap.base] || Object.values(BASES)[0], ...ap }, C = { claro: { ...E.claro, ...ap.claro }, oscuro: E.oscuro === null ? null : { ...E.oscuro, ...ap.oscuro } };
 const lum = h => { const c = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(v => v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4); return .2126 * c[0] + .7152 * c[1] + .0722 * c[2]; };
 const con = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + .05) / (y + .05); };
