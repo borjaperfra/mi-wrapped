@@ -401,8 +401,8 @@
   function start(x, y) { pen = [[x, y]]; strokes.push(pen); nib = { x: x, y: y, k: 1, vx: 0, vy: 0 }; dirty = true; }
   function stop() { if (pen && pen.length < 3) strokes.pop(); pen = null; tools.hidden = !strokes.length; dirty = true; }
   function doodle() { // sin arrastrar, dibuja solo
-    var name = W.garabatos[turn++ % W.garabatos.length], d = Trazos.dame(name, W.dibujos), D = Trazos.suave(d.puntos, .5), vu = vw / u, narrow = vw < 720;
-    var s = narrow ? Math.min(.8, (vu - 6) / d.ancho) : Math.min(1, 40 / d.ancho), ox = narrow ? (vu - d.ancho * s) / 2 : vu - d.ancho * s - 5, oy = narrow ? Z.y - Z.r - 6 : 62, i = 0, id = ++auto, t0 = performance.now();
+    var name = W.garabatos[turn++ % W.garabatos.length], d = Trazos.dame(name, W.dibujos), D = Trazos.suave(d.puntos, .5), vu = vw / u, fin = (document.querySelector('#final .year .n:last-child').getBoundingClientRect().right - stage.getBoundingClientRect().left) / u, hueco = vu - fin - 8, narrow = hueco < 24; // a la derecha del año si cabe; si no, encima
+    var s = Math.min(.8, (narrow ? Math.min(vu - 6, 34) : Math.min(hueco, 44)) / d.ancho), ox = narrow ? (vw < 720 ? (vu - d.ancho * s) / 2 : vu - d.ancho * s - 5) : fin + 4 + (hueco - d.ancho * s) / 2, oy = narrow ? Z.y - Z.r - 4 : 62, i = 0, id = ++auto, t0 = performance.now();
     start(D[0][0] * s + ox, D[0][1] * s + oy);
     (function step() {
       if (id !== auto || !pen) return;

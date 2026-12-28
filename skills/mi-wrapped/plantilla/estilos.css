@@ -82,7 +82,7 @@ html:not(.js) .year .o { border: .08em solid; border-radius: 50%; }
 .hito { position: absolute; left: 0; right: 0; top: calc(var(--y) * var(--u)); bottom: calc((100 - var(--ly, 86)) * var(--u)); margin: 0 !important; }
 .hito .pole { position: absolute; left: 0; top: 0; bottom: 0; width: 1.5px; background: var(--tinta); transform: scaleY(0); transform-origin: bottom; transition: transform .45s var(--ease); }
 .hito .lb { position: absolute; left: calc(1.8 * var(--u)); right: 0; top: 0; margin-top: -.15em; font-size: max(15px, calc(2.5 * var(--u))); line-height: 1.22; letter-spacing: -.01em; opacity: 0; transform: translateY(calc(1.5 * var(--u))); transition: opacity .4s, transform .6s var(--ease); }
-.hito strong { display: block; font-weight: 600; text-wrap: balance; }
+.hito strong { display: block; font-family: var(--titulos); font-weight: var(--peso); text-wrap: balance; }
 .hito .hd { display: block; font-size: max(13px, calc(1.85 * var(--u))); letter-spacing: 0; line-height: 1.4; }
 .hito.up .pole { transform: none; }
 .hito.up .lb { opacity: 1; transform: none; transition-delay: .2s; }

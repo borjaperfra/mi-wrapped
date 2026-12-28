@@ -4,7 +4,7 @@ Una skill de Claude Code para montar el resumen de tu año: una web que se recor
 
 Todo se hace en tu ordenador. Si luego quieres publicarla, es una carpeta de ficheros normales que puedes subir donde te apetezca.
 
-Nació de [borjaperezfrances.com/2026](https://borjaperezfrances.com/2026), el mío. La plantilla trae cinco aspectos distintos y se le pueden cambiar los colores, la letra y los dibujos, para que el tuyo se parezca a ti.
+Nació de [borjaperezfrances.com/wrapped2026](https://borjaperezfrances.com/wrapped2026), el mío. La plantilla trae cinco aspectos distintos y se le pueden cambiar los colores, la letra y los dibujos, para que el tuyo se parezca a ti.
 
 ## Instalar
 

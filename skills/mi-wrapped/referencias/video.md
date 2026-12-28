@@ -6,7 +6,7 @@
 | --- | --- |
 | `--vertical` | 1080 × 1920. Sin ella, 1920 × 1080 |
 | `--fotos` | Una captura por parada, sin grabar |
-| `--segundos 70` | Duración aproximada. Sin ella, entre 60 y 80 en horizontal; el vertical puede alargarse un poco, porque cabe menos en pantalla |
+| `--segundos 70` | Duración aproximada. Sin ella, entre 60 y 80. En vertical cabe menos en pantalla, así que conviene quitar más piezas |
 | `--fps 60` | El doble de fotogramas y de espera. Por defecto, 30 |
 | `--musica tranquila` | `alegre` (por defecto), `tranquila`, `nocturna` o `no` |
 | `--semilla 12` | Otra melodía con el mismo carácter |

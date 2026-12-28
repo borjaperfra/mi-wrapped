@@ -49,8 +49,11 @@ function guion(pulso, pide) {
   // Un título de mes suelto en pantalla no necesita una parada entera
   P.forEach(p => { p.t = Math.max(p.t, 1.3); const c = (p.a + p.b) / 2 - vu / 2; p.s0 = p.pasea ? p.a - vu * .05 : c - .8; p.s1 = p.pasea ? Math.max(p.a - vu * .05, p.b - vu * .95) : c + .8; p.t0 = p.a + Math.min(12, (p.b - p.a) * .2); p.t1 = p.b + 11; });
   P.unshift({ t: 2.2, s0: 0, s1: 0, t0: M.A.x, t1: M.A.x }); P.push({ t: 6, s0: maxS, s1: maxS, t0: M.Z.x, t1: M.Z.x, final: true });
-  const viaje = p => p.final || p === P[1] ? 1.5 : p.paso ? 1.4 : 1, bruto = P.reduce((n, p, i) => n + p.t + (i ? viaje(p) : 0), 0), fijo = P.length * 1.05 + 8.2, meta = pide || Math.max(60, Math.min(76, bruto)), q = Math.max(.35, Math.min(pide ? 3 : 1.35, (meta - fijo) / (bruto - fijo)));
-  let t = 0; P.forEach((p, i) => { p.llega = t; const extremo = !i || p.final; p.sale = t + Math.max(2, Math.round((extremo ? p.t : p.t * q) / pulso)) * pulso; t = p.sale + (P[i + 1] ? Math.max(2, Math.round(viaje(P[i + 1]) / pulso)) * pulso : 0); });
+  const viaje = p => p.final || p === P[1] ? 1.5 : p.paso ? 1.4 : 1, bruto = P.reduce((n, p, i) => n + p.t + (i ? viaje(p) : 0), 0), meta = pide || Math.max(62, Math.min(78, bruto)), medio = pulso / 2;
+  // Todo cae a tiempo con la música. Si no cabe, se acortan las paradas por igual hasta llegar a la duración
+  let t = 0, q = pide ? 3 : 1.35;
+  const reparte = () => { t = 0; P.forEach((p, i) => { p.llega = t; const extremo = !i || p.final; p.sale = t + Math.max(2, Math.round((extremo ? p.t : p.t * q) / medio)) * medio; t = p.sale + (P[i + 1] ? Math.max(2, Math.round(viaje(P[i + 1]) * Math.max(.8, Math.min(1, q)) / medio)) * medio : 0); }); };
+  for (reparte(); t > meta && q > .3; q -= .01) reparte();
   P.forEach(p => { p.s0 = Math.max(0, Math.min(maxS, p.s0)); p.s1 = Math.max(0, Math.min(maxS, p.s1)); });
   const io = e => e * e * e * (e * (6 * e - 15) + 10), mez = (a, b, k) => a + (b - a) * k, visto = new Set(); let tip = 0, hecho = false;
   window.__cam = {
@@ -102,7 +105,7 @@ if (o.fotos) { // el final de cada parada, que es cuando está todo dibujado
     let pista = o.audio; if (!pista) { pista = path.join(tmp, 'm.wav'); fs.writeFileSync(pista, compone({ segundos: G.total, caracter: car, semilla: +(o.semilla || 7), golpes })); }
     // Volumen medido y corregido a -14 LUFS, lo habitual en redes
     const m = spawnSync('ffmpeg', ['-hide_banner', '-i', pista, '-t', String(G.total), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json', '-f', 'null', '-'], { encoding: 'utf8' }).stderr, j = JSON.parse(m.slice(m.lastIndexOf('{'), m.lastIndexOf('}') + 1));
-    await corre(['-i', mudo, '-i', pista, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', `volume=${(-14 - j.input_i).toFixed(2)}dB,alimiter=limit=.8:level=false,afade=t=out:st=${Math.max(0, G.total - 1.8)}:d=1.8,aresample=48000`, '-c:a', 'aac', '-b:a', '192k', '-t', String(G.total), '-movflags', '+faststart', final]);
+    await corre(['-i', mudo, '-i', pista, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', `volume=${(-14 - j.input_i).toFixed(2)}dB,alimiter=limit=.7:level=false,afade=t=out:st=${Math.max(0, G.total - 1.8)}:d=1.8,aresample=48000`, '-c:a', 'aac', '-b:a', '192k', '-t', String(G.total), '-movflags', '+faststart', final]);
   }
   fs.rmSync(tmp, { recursive: true, force: true }); console.log('Vídeo: ' + final);
 }

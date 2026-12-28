@@ -67,7 +67,8 @@
      "img": "esmalte.svg",
      "enlace": "https://example.com/esmalte",
      "likes": 64,
-     "fecha": "2026-03-21"
+     "fecha": "2026-03-21",
+     "video": false
     },
     {
      "tipo": "tarjeta",
@@ -125,7 +126,8 @@
      "titulo": "La tienda del taller",
      "img": "web.svg",
      "enlace": "https://example.com/tienda",
-     "fecha": "2026-05-12"
+     "fecha": "2026-05-12",
+     "video": false
     },
     {
      "tipo": "contador",
@@ -271,7 +273,8 @@
     },
     {
      "tipo": "estrellas",
-     "numero": 57
+     "numero": 57,
+     "video": false
     },
     {
      "tipo": "hito",

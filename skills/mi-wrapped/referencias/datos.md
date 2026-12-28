@@ -83,7 +83,7 @@ Empieza por una base y cambia lo que quieras:
 
 - `claro` y `oscuro` llevan `fondo`, `tinta` y `acento`, en `#rrggbb`. El acento pinta la línea, los corazones y las etiquetas. Con `trazo` la línea puede ir de otro color. `"oscuro": null` deja solo el modo claro.
 - `modo`: `claro`, `oscuro` o `auto`.
-- `fuente` y `titulos`: nombres de Google Fonts. `peso` es el de los títulos.
+- `fuente` y `titulos`: nombres de Google Fonts. `peso` es el de los títulos y tiene que existir en esa letra: si pides uno que no tiene, Google no la carga y verás la de reserva.
 - `cero` es lo gordo que se ve el cero (0.08 es fino, 0.12 grueso). Ajústalo para que pegue con los números de la letra elegida.
 - `grosor` multiplica el de la línea.
 - `local: true` no carga nada de Google. En `fuente` pon una letra instalada, o deja que use la de `respaldo`.
